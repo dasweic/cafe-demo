@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Menu | Brown Berries</title>
+
+    <meta name="description"
+        content="Explore the delicious menu at Brown Berries. Coffee, beverages, snacks, desserts and more.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Brown <span>Berries.</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="index.html">Home</a>
+            <a href="dishes.html" class="active">Dishes</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+
+        </nav>
+
+        <a href="index.html#contact" class="nav-button">
+            Visit Us
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- MENU HERO -->
+
+    <section class="menu-hero">
+
+        <span class="subtitle">A LITTLE SOMETHING FOR EVERYONE</span>
+
+        <h1>Our <span>Menu.</span></h1>
+
+        <p>
+            Good food brings people together.
+            Discover your next favourite flavour at Brown Berries.
+        </p>
+
+        <div class="menu-breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <span>Our Menu</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU SECTION -->
+
+    <section class="menu-section">
+
+        <div class="menu-heading">
+
+            <div>
+
+                <span class="subtitle">MADE WITH LOVE</span>
+
+                <h2>Explore Our <span>Delights.</span></h2>
+
+            </div>
+
+            <p>
+                Fresh ingredients, beautiful flavours
+                and something special in every bite.
+            </p>
+
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+
+        <div class="filter-container">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="coffee">
+                Coffee
+            </button>
+
+            <button class="filter-btn" data-filter="beverages">
+                Beverages
+            </button>
+
+            <button class="filter-btn" data-filter="snacks">
+                Snacks
+            </button>
+
+            <button class="filter-btn" data-filter="desserts">
+                Desserts
+            </button>
+
+            <button class="filter-btn" data-filter="main-course">
+                Main Course
+            </button>
+
+        </div>
+
+
+        <!-- DISH CARDS -->
+        <div class="menu-grid" id="menuGrid">
+            <p id="loadingMessage">Loading dishes...</p>
+        </div>
+
+        <!-- EMPTY MESSAGE -->
+
+        <p id="noResults" class="no-results">
+            No dishes found in this category.
+        </p>
+
+    </section>
+
+
+    <!-- MENU FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    Brown <span>Berries.</span>
+                </a>
+
+                <p>
+                    Fresh Moments, Beautiful Flavours.
+                    A little happiness in every bite.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="dishes.html">Dishes</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">YouTube</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                Brown Berries. All rights reserved.
+            </p>
+
+            <p>Made with ♥ for coffee lovers.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
